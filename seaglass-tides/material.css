@@ -1,0 +1,196 @@
+/* C only. Pearl surfaces, frosted jade and a deeper polished edge. */
+:root {
+  color-scheme: light;
+  --optical-ink: #142b25;
+  --optical-muted: #486159;
+  --optical-accent: #25564a;
+  --optical-line: #c4d4c9;
+  --optical-outer: #e1e9e2;
+  --optical-shell: #eff3ee;
+  --optical-paper: #f8f9f4;
+  --optical-input: #edf2ec;
+  --optical-soft: #e7eee6;
+  --optical-tint: #dbeade;
+  --optical-result-edge: #a5c4b3;
+  --optical-track: #cbd7cc;
+  --optical-focus: #307861;
+  --optical-danger: #9a2940;
+  --champagne-shadow: #23493e1f;
+  --champagne-panel: linear-gradient(158deg, #fbfbf7f2, #f0f4eef7);
+  --champagne-field: linear-gradient(165deg, #fafaf5, #edf1eb);
+  --champagne-rail: #347765;
+  --champagne-result-ink: #13382f;
+  --champagne-result: radial-gradient(ellipse at 38% -22%, #fafff3bd 12%, transparent 67%), linear-gradient(120deg, #d7e9de, #e8f2e8 43%, #c9e0d4 100%);
+  --champagne-metal: radial-gradient(ellipse at 20% -30%, #f7fff1a1 10%, transparent 60%), linear-gradient(167deg, #e0f5df, #bdddc8 55%, #9dc5ae);
+  --champagne-metal-ink: #193f34;
+  --glass-button: radial-gradient(ellipse at 12% 110%, #8ec9ad50, transparent 46%), linear-gradient(172deg, #4d8578 0%, #3a7365 23%, #24594d 56%, #2d6b5b 100%);
+}
+
+body:has(.seaglass-tides) {
+  background: radial-gradient(ellipse at 50% -10%, #f7faf3 0%, var(--optical-outer) 77%);
+}
+.app.seaglass-tides { background: var(--optical-shell); }
+.seaglass-tides:not(.copper-c-form) #c-estimate-header {
+  min-height: 193px;
+  padding: max(24px, env(safe-area-inset-top)) 24px 38px;
+  background: #eff4ee;
+}
+.seaglass-tides .intro-module .optical-hero-image {
+  object-position: right center;
+  filter: none;
+}
+.seaglass-tides .intro-module::before {
+  background: linear-gradient(90deg, #f6f7eee3 0%, #f5f7ed24 53%, transparent 76%);
+}
+.seaglass-tides:not(.copper-c-form) .copper-brand {
+  margin-bottom: 12px;
+  border-inline-start-color: #438173;
+}
+.seaglass-tides:not(.copper-c-form) .intro-module h1 {
+  font-size: clamp(27px, 7.9vw, 38px);
+  line-height: 1.16;
+}
+.seaglass-tides #c-estimate-header + #calculator { margin-top: -16px; --optical-gutter: 12px; }
+.seaglass-tides .calculator-panel {
+  padding: 13px 12px 10px;
+  border-color: #b7c9bb;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 2px #ffffffae, 0 4px 12px #24443a17;
+}
+.seaglass-tides .amount > strong {
+  padding: 5px 11px;
+  border-color: #d3dfd4;
+  background: linear-gradient(161deg, #f7f9f3, #e4ebe2);
+}
+.seaglass-tides #amount::-webkit-slider-thumb {
+  border-color: #fcfff9;
+  background: radial-gradient(circle at 31% 27%, #fff, #eef1e4 47%, #b1c9bc 100%);
+  box-shadow: 0 0 0 1px #87ad99, 0 2px 5px #3b72554d;
+}
+.seaglass-tides #amount::-moz-range-thumb {
+  border-color: #fcfff9;
+  background: radial-gradient(circle at 31% 27%, #fff, #eef1e4 47%, #b1c9bc 100%);
+  box-shadow: 0 0 0 1px #87ad99, 0 2px 5px #3b72554d;
+}
+.seaglass-tides .term-section { border-color: #dae4db; }
+.seaglass-tides .choices .selected,
+.seaglass-tides .inline-amount .bands button.selected {
+  border-color: #8db49d;
+  background: var(--champagne-metal);
+  color: var(--champagne-metal-ink);
+  box-shadow: inset 0 1px 0 #fcfff8, inset 0 -2px 0 #54836832, 0 3px 5px #3a715b22;
+}
+.seaglass-tides .purpose-section {
+  position: relative;
+  padding-top: 23px;
+  margin-block: 12px 13px;
+}
+.seaglass-tides .purpose-section summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  min-height: 37px;
+  padding: 0 10px;
+}
+.seaglass-tides .purpose-section summary > span {
+  position: absolute;
+  inset: 0 auto auto 0;
+  color: var(--optical-ink);
+  font-size: 15px;
+  line-height: 19px;
+  font-weight: 800;
+}
+.seaglass-tides .purpose-section summary > strong {
+  justify-self: start;
+  margin: 0;
+  text-align: start;
+  font-weight: 650;
+}
+.seaglass-tides .purpose-section summary b { justify-self: end; }
+.seaglass-tides .result {
+  border-color: #b6d0c0;
+  border-radius: 15px;
+  box-shadow: inset 0 0 0 2px #fcfff756, inset 0 3px 9px #fff8, 0 2px 4px #40746117;
+}
+.seaglass-tides .payment-row { padding: 9px 8px 3px; }
+.seaglass-tides .payment-row #payment {
+  font-size: clamp(33px, 10.65vw, 50px);
+  line-height: 1.04;
+  letter-spacing: -.042em;
+  text-shadow: 0 1px 0 #fff8;
+}
+.seaglass-tides .cost-details summary { color: #215a4b; font-weight: 700; }
+.seaglass-tides #calculator .apply-dock { margin-top: 8px; }
+.seaglass-tides #calculator .apply-dock .sundial-activity {
+  display: grid;
+  grid-template-columns: max-content minmax(0,1fr) max-content;
+  align-items: center;
+  gap: 9px;
+  overflow: hidden;
+  border-color: #cedbd1;
+  border-inline-start: 2px solid #8fb2a5;
+  background: linear-gradient(170deg, #f9fbf6, #eef3ed);
+  opacity: 1;
+  visibility: visible;
+}
+.seaglass-tides .sundial-activity:focus-visible { outline: 2px solid var(--optical-focus); outline-offset: 2px; }
+.seaglass-tides .sundial-activity .optical-activity-label { line-height: 1.12; }
+.seaglass-tides .sundial-activity .optical-activity-label small { margin-top: 3px; }
+.seaglass-tides .sundial-activity .capsule-person {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 5px;
+  color: var(--optical-ink);
+  font-size: 13px;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+.seaglass-tides .sundial-activity .capsule-person > strong { color: inherit; }
+.seaglass-tides .sundial-activity .capsule-status { font-size: 11px; line-height: 1.1; white-space: nowrap; }
+.seaglass-tides #calculator .apply-dock .notice-amount {
+  min-width: 45px;
+  margin: 0;
+  text-align: center;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.seaglass-tides .primary {
+  touch-action: manipulation;
+  min-height: 51px;
+  padding: 9px 13px;
+  color: #f9fff9;
+  background: var(--glass-button);
+  border: 1px solid #78b6a4;
+  border-top-color: #d3f0df;
+  border-radius: 17px;
+  box-shadow: inset 0 0 0 2px #d1f5e26c, inset 0 -3px 0 #a0dbbe49, 0 4px 0 #629b86, 0 7px 10px #214d3d3d;
+  letter-spacing: .035em;
+  text-shadow: 0 1px 1px #193a31;
+  line-height: 1.25;
+}
+.seaglass-tides .primary::before {
+  background: radial-gradient(ellipse at 11% 0%, #e3f8e374 0, transparent 43%), linear-gradient(160deg, #d1fae231, transparent 26%);
+}
+.seaglass-tides .primary:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: inset 0 0 0 1px #d1f5e275, inset 0 2px 4px #1d4d3e8f, 0 1px 0 #629b86, 0 3px 5px #214d3d31;
+}
+.seaglass-tides #apply { font-size: clamp(19px, 5.65vw, 23px); }
+.seaglass-tides #calculator .disclaimer { color: var(--optical-muted); }
+.seaglass-tides.copper-c-form .intro-module { background: linear-gradient(120deg, #f5f8f1, #e4eee4); }
+.seaglass-tides.copper-c-form .form-amount { background: linear-gradient(160deg, #f8fbf4, #e7f0e7); }
+.seaglass-tides .form-foot p { color: var(--optical-muted); }
+.seaglass-tides .card.success .line { color: #fff; }
+
+@media (max-width: 360px) {
+  .seaglass-tides:not(.copper-c-form) #c-estimate-header { padding-inline: 18px; }
+  .seaglass-tides #c-estimate-header + #calculator { --optical-gutter: 9px; }
+  .seaglass-tides .calculator-panel { padding-inline: 10px; }
+}
+@media (max-height: 760px) {
+  .seaglass-tides:not(.copper-c-form) #c-estimate-header { min-height: 170px; padding-block: 16px 32px; }
+  .seaglass-tides .purpose-section { margin-block: 9px; }
+}
+@media (forced-colors: active) {
+  .seaglass-tides .primary { background: ButtonFace; color: ButtonText; border: 2px solid ButtonText; text-shadow: none; box-shadow: none; }
+  .seaglass-tides .primary::before { display: none; }
+}
